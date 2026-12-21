@@ -15,3 +15,10 @@ R2 = 0.9116 and RMSE of $22,237, an 8.92% reduction versus Linear Regression. Ge
 
 Built a TensorFlow/Keras MLP with 66 inputs and hidden layers of 64, 32 and 16 units; trained with Adam and MSE for 100 epochs,
 achieving final validation RMSE of approximately $34,341.
+
+• Built a convolutional neural network in TensorFlow/Keras to classify images across the 10 CIFAR-10 categories.
+• Designed a three-block convolutional architecture with 32, 64, and 128 filters, max-pooling, a 128-unit dense layer,
+and dropout regularization.
+• Trained the model for 10 epochs with batch size 64 and a 20% validation split; tracked training/validation accuracy
+and loss.
+• Evaluated test performance and inspected predictions using a confusion matrix and class-level visualizations.

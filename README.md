@@ -1,0 +1,4 @@
+Built an MLP with 42 inputs, 32- and 16-unit ReLU hidden layers, 20% dropout and sigmoid output for bank
+marketing response prediction on 750,000 records. Applied one-hot encoding, stratified splitting and training-set
+standardization; trained with Adam and binary cross-entropy for 20 epochs. Achieved 92.92% accuracy, 73.11%
+precision, 65.36% recall, F1 of 0.6901 and ROC-AUC of 0.9608 on 150,000 holdout records

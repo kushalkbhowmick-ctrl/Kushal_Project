@@ -12,3 +12,6 @@ Logistic Regression.
 
 Engineered 66 features from 1,250 filtered records; combined Linear Regression and a 200-tree Random Forest to achieve holdout
 R2 = 0.9116 and RMSE of $22,237, an 8.92% reduction versus Linear Regression. Generated predictions for 1,459 test properties.
+
+Built a TensorFlow/Keras MLP with 66 inputs and hidden layers of 64, 32 and 16 units; trained with Adam and MSE for 100 epochs,
+achieving final validation RMSE of approximately $34,341.

@@ -3,6 +3,8 @@ marketing response prediction on 750,000 records. Applied one-hot encoding, stra
 standardization; trained with Adam and binary cross-entropy for 20 epochs. Achieved 92.92% accuracy, 73.11%
 precision, 65.36% recall, F1 of 0.6901 and ROC-AUC of 0.9608 on 150,000 holdout records.
 
+Applied K-Means to 750,000 records with 42 standardized features; evaluated five cluster configurations using inertia and identified
+three segments of approximately 210K, 217K and 324K records. Benchmarked classifiers for reproducing cluster-generated labels.
 
 
 Benchmarked Logistic Regression, Random Forest and MLP on 750,000 records with 42 encoded features. A 100-tree Random Forest

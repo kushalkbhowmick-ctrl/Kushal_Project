@@ -6,7 +6,9 @@ precision, 65.36% recall, F1 of 0.6901 and ROC-AUC of 0.9608 on 150,000 holdout 
 Applied K-Means to 750,000 records with 42 standardized features; evaluated five cluster configurations using inertia and identified
 three segments of approximately 210K, 217K and 324K records. Benchmarked classifiers for reproducing cluster-generated labels.
 
-
 Benchmarked Logistic Regression, Random Forest and MLP on 750,000 records with 42 encoded features. A 100-tree Random Forest
 achieved 93.19% accuracy, 75.67% precision and 0.698 F1 on 150,000 holdout records; improved recall from 50.99% to 64.74% over
 Logistic Regression.
+
+Engineered 66 features from 1,250 filtered records; combined Linear Regression and a 200-tree Random Forest to achieve holdout
+R2 = 0.9116 and RMSE of $22,237, an 8.92% reduction versus Linear Regression. Generated predictions for 1,459 test properties.
